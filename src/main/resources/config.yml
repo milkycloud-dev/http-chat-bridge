@@ -1,0 +1,5 @@
+# Port on 127.0.0.1 where the plugin accepts messages.
+port: 18765
+# Shared secret. Every request must carry the same value in its "token" field.
+# The plugin refuses to start while this is empty. Replace CHANGE_ME with a long random string.
+token: CHANGE_ME

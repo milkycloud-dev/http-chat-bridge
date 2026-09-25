@@ -1,0 +1,7 @@
+name: DiscordChatBridge
+version: '1.0.0'
+main: online.milkycloud.discordchat.DiscordChatBridge
+api-version: '1.21'
+author: milkycloud-dev
+website: https://github.com/milkycloud-dev/http-chat-bridge
+description: Localhost HTTP endpoint that lets a Discord or Telegram bot post messages into the game chat
