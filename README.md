@@ -1,3 +1,5 @@
+> **Source-Available Portfolio (All Rights Reserved)** — Source code is publicly visible solely for technical portfolio review and authorship verification (milkydev.xyz / Inflexus.world). Copying, compiling for deployment, running on third-party servers, redistribution, and AI/LLM-assisted adaptation are prohibited. [Full terms](https://inflexus.world/abuse).
+
 <p align="center"><img src="assets/icon.png" width="128" height="128" alt="HTTP Chat Bridge icon"></p>
 
 <h1 align="center">HTTP Chat Bridge</h1>
@@ -6,7 +8,6 @@
 
 <p align="center">
   <a href="https://github.com/milkycloud-dev/http-chat-bridge/actions/workflows/build.yml"><img src="https://github.com/milkycloud-dev/http-chat-bridge/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-  <a href="https://github.com/milkycloud-dev/http-chat-bridge/releases/latest"><img src="https://img.shields.io/github/v/release/milkycloud-dev/http-chat-bridge" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-lightgrey" alt="License: proprietary"></a>
 </p>
 
@@ -66,22 +67,12 @@ curl -s -X POST http://127.0.0.1:18765/broadcast \
 - Bukkit, Spigot or Paper API 1.21
 - A sender process on the same host (a Discord or Telegram bot, a webhook relay, a cron script)
 
-### Installation
-
-1. Download `http-chat-bridge-<version>.jar` from [Releases](https://github.com/milkycloud-dev/http-chat-bridge/releases) and put it into `plugins/`.
-2. Start the server once, then set a long random `token` in `plugins/DiscordChatBridge/config.yml`. Do not leave the sample value `CHANGE_ME`.
-3. Restart and check the log line `DiscordChatBridge listening on 127.0.0.1:18765`.
-
 ### Configuration
 
 | Key | Default | Meaning |
 |---|---|---|
 | `port` | `18765` | local port of the endpoint |
 | `token` | `CHANGE_ME` | shared secret; an empty value disables the plugin |
-
-### Releases
-
-Every tag `v*` is built by GitHub Actions from this source and published in [Releases](../../releases). The build log of each release is public, so every jar can be traced to its commit.
 
 ### Known limitations
 
@@ -93,7 +84,8 @@ Every tag `v*` is built by GitHub Actions from this source and published in [Rel
 
 ### License
 
-Proprietary, all rights reserved. Official release binaries may be run unmodified on servers you operate. Copying, modifying or redistributing the code or the binaries requires written permission. Full terms: [LICENSE](LICENSE).
+View only. See [LICENSE](LICENSE) and [upstream notices](NOTICE-PATCHES.md).
+
 
 <a id="русский"></a>
 
@@ -149,22 +141,12 @@ curl -s -X POST http://127.0.0.1:18765/broadcast \
 - API Bukkit, Spigot или Paper 1.21
 - Процесс-отправитель на той же машине (бот Discord или Telegram, ретранслятор вебхуков, скрипт по расписанию)
 
-### Установка
-
-1. Скачать `http-chat-bridge-<версия>.jar` из [Releases](https://github.com/milkycloud-dev/http-chat-bridge/releases) и положить в `plugins/`.
-2. Запустить сервер один раз и задать длинный случайный `token` в `plugins/DiscordChatBridge/config.yml`. Значение-образец `CHANGE_ME` оставлять нельзя.
-3. Перезапустить сервер и найти в логе строку `DiscordChatBridge listening on 127.0.0.1:18765`.
-
 ### Настройки
 
 | Ключ | По умолчанию | Назначение |
 |---|---|---|
 | `port` | `18765` | локальный порт |
 | `token` | `CHANGE_ME` | общий секрет; пустое значение выключает плагин |
-
-### Релизы
-
-Каждый тег `v*` собирается из этих исходников в GitHub Actions и публикуется в [Releases](../../releases). Лог сборки каждого релиза открыт, так что любой jar можно сверить с его коммитом.
 
 ### Известные ограничения
 
@@ -176,4 +158,4 @@ curl -s -X POST http://127.0.0.1:18765/broadcast \
 
 ### Лицензия
 
-Проприетарная, все права защищены. Официальные сборки из релизов можно запускать без изменений на своих серверах. Копировать, изменять и распространять код или сборки можно только с письменного разрешения. Полный текст: [LICENSE](LICENSE).
+Только для ознакомления. См. [условия](LICENSE) и [права авторов исходных компонентов](NOTICE-PATCHES.md).

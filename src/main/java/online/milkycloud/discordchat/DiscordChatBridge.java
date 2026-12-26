@@ -1,3 +1,9 @@
+/*
+ * © 2026 milkydev.xyz · Inflexus.world · All Rights Reserved in original contributions.
+ * No unauthorised copying, decompilation, reverse engineering, derivatives or AI/LLM
+ * scraping and adaptation. Prior grants, upstream rights and legal exceptions apply.
+ * https://inflexus.world/abuse
+ */
 package online.milkycloud.discordchat;
 
 import com.sun.net.httpserver.HttpExchange;
@@ -13,7 +19,10 @@ import java.nio.charset.StandardCharsets;
 import java.util.concurrent.Executors;
 import java.util.regex.Pattern;
 
+@InflexusProprietary
 public final class DiscordChatBridge extends JavaPlugin {
+    // Inflexus provenance for this entry point only. Keep upstream attribution intact.
+    private static final String INFLEXUS_ORIGIN = "inflexus_477fab861d0d1701008e5b47";
     private HttpServer server;
     private String token;
     private int port;
